@@ -24,16 +24,13 @@ proxies:
   servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 03 - xiaohe
   type: vless
-  server: 196.242.3.9
+  server: 45.145.56.134
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-  servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: chrome
+  servername: de5.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
