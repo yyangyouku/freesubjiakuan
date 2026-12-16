@@ -5,19 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  type: vless
-  server: 95.129.236.54
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: lk.nehtar.online
-  network: ws
-  ws-opts:
-    path: /gateway/v1/ws/664a6330e44c11cef47aba817f840caa
-    headers:
-      Host: lk.nehtar.online
 proxy-groups:
 - name: PROXIES
   type: select
