@@ -6,18 +6,18 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 172.66.44.42
+  server: 104.16.230.132
   port: 443
-  uuid: d394eddd-cbc3-4576-8f75-b40bde92d08e
+  uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: guduz-tmvr.fggf2026.workers.dev
+  servername: rangers-lawyer-intend-journalist.trycloudflare.com
   network: ws
   ws-opts:
-    path: /stream/DEVCOP/b40bde92d08e/loc-0?ed=2048
+    path: /49d3ae2f3ff2755edf3df545
     headers:
-      Host: guduz-tmvr.fggf2026.workers.dev
+      Host: rangers-lawyer-intend-journalist.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
