@@ -12,13 +12,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇱 CL 02 - xiaohe
-  type: ss
-  server: 207.210.103.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇱 CL 03 - xiaohe
   type: vmess
   server: 207.210.103.6
   port: 11371
@@ -29,6 +22,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇨🇱 CL 03 - xiaohe
+  type: ss
+  server: 207.210.103.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
