@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇷🇴 RO 01 - xiaohe
   type: vmess
-  server: 172.111.130.6
+  server: 172.111.130.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 172.111.130.15
 - name: 🇷🇴 RO 02 - xiaohe
   type: vmess
   server: 172.111.130.8
@@ -28,7 +28,7 @@ proxies:
   servername: ''
 - name: 🇷🇴 RO 03 - xiaohe
   type: vmess
-  server: 172.111.130.15
+  server: 172.111.130.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 172.111.130.15
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
