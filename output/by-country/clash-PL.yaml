@@ -20,19 +20,19 @@ proxies:
   udp: true
 - name: 🇵🇱 PL 03 - xiaohe
   type: vmess
-  server: 178.95.224.15
-  port: 11371
+  server: 178.95.224.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.95.224.15
+  servername: 178.95.224.8
 - name: 🇵🇱 PL 04 - xiaohe
   type: vmess
-  server: 84.20.4.84
-  port: 1270
+  server: 178.95.224.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
