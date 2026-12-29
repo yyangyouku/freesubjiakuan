@@ -43,33 +43,6 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: 🇺🇸 美国 (United States) 04 (家宽) - xiaohe
-  type: vless
-  server: 104.26.13.31
-  port: 8443
-  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: dry-snow-82af.xncncnxnnsnz.workers.dev
-- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
-  type: vless
-  server: 202.85.53.7
-  port: 48826
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560fp=chrome
-    headers:
-      Host: 202.85.53.7
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,8 +51,6 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 04 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -88,7 +59,5 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 04 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

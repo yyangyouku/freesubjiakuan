@@ -5,6 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaohe
+  type: vless
+  server: f-input-1.kryvento.ir
+  port: 443
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: f-output-1.kryvento.ir
+- name: 🇫🇮 FI 02 - xiaohe
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -15,7 +24,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 02 - xiaohe
+- name: 🇫🇮 FI 03 - xiaohe
   type: ss
   server: 213.176.92.148
   port: 40647
@@ -29,6 +38,7 @@ proxy-groups:
   - AUTO
   - 🇫🇮 FI 01 - xiaohe
   - 🇫🇮 FI 02 - xiaohe
+  - 🇫🇮 FI 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +46,6 @@ proxy-groups:
   proxies:
   - 🇫🇮 FI 01 - xiaohe
   - 🇫🇮 FI 02 - xiaohe
+  - 🇫🇮 FI 03 - xiaohe
 rules:
 - MATCH,PROXIES
