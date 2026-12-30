@@ -1,0 +1,34 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇦🇲 AM 01 - xiaohe
+  type: vless
+  server: 31.97.58.104
+  port: 443
+  uuid: f034d04f-b831-45b5-b12e-837b92545636
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: build-relay-c38080.z0t0dt2rdg.workers.dev
+  network: ws
+  ws-opts:
+    path: /?ed=2560&cc=NL&sb=1
+    headers:
+      Host: build-relay-c38080.z0t0dt2rdg.workers.dev
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇦🇲 AM 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇦🇲 AM 01 - xiaohe
+rules:
+- MATCH,PROXIES
