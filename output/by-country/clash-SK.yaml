@@ -17,17 +17,6 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 02 - xiaohe
   type: vmess
-  server: 178.83.150.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 03 - xiaohe
-  type: vmess
   server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇰 SK 04 - xiaohe
+- name: 🇸🇰 SK 03 - xiaohe
   type: vless
   server: 196.245.153.111
   port: 443
@@ -49,6 +38,17 @@ proxies:
     public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
   servername: 76574ct.nl8.h1clayd.click
   client-fingerprint: chrome
+- name: 🇸🇰 SK 04 - xiaohe
+  type: vmess
+  server: 178.83.150.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
