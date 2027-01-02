@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇷🇸 RS 01 - xiaohe
   type: vmess
-  server: 87.86.210.6
+  server: 87.86.210.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇷🇸 RS 02 - xiaohe
   type: vmess
-  server: 87.86.210.15
+  server: 87.86.210.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
